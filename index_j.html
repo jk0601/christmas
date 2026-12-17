@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merry Christmas - AISH -</title>
+<meta name="claude:search" content="A Christmas greeting card drawn as live knitting: the headline Merry Christmas - AISH - is stitched in red and cream yarn on a wooden table. Pull the loose thread to unravel the cloth and watch it knit itself back, or type a new message into the headline. The pixel button reads Unravel. Also known as a knitted sweater card or holiday knit greeting.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="stage" content="drawable" layoutsubtree>
+  <div id="page" drawable>
+    <div id="mount">
+      <div id="card" class="y2">
+        <div class="band top" aria-hidden="true"><i class="p0"></i><i class="p1"></i></div>
+        <h1 id="head" contenteditable="plaintext-only" spellcheck="false" autocapitalize="off" autocorrect="off" aria-label="A headline you can edit" data-live>Merry Christmas!</h1>
+        <p id="sub" contenteditable="plaintext-only" spellcheck="false" autocapitalize="off" autocorrect="off" aria-label="A signature line you can edit" data-live style="left:670px">Locallife</p>
+        <div id="caret" aria-hidden="true"></div>
+        <div class="row">
+          <fieldset class="yarns" aria-label="Yarn colours">
+            <label data-live><input type="radio" name="yarn" value="y0" aria-label="Cream and navy"><span style="--c:#efe4cc;--d:#1f3157"></span></label>
+            <label data-live><input type="radio" name="yarn" value="y1" aria-label="Navy and cream"><span style="--c:#1f3157;--d:#f1e7d0"></span></label>
+            <label data-live><input type="radio" name="yarn" value="y2" aria-label="Red and cream" checked><span style="--c:#b93a2a;--d:#f4ead6"></span></label>
+            <label data-live><input type="radio" name="yarn" value="y3" aria-label="Green and cream"><span style="--c:#2c5a47;--d:#f1e7d0"></span></label>
+          </fieldset>
+          <label class="size" data-live><span class="glyph a1" aria-hidden="true"></span><input type="range" id="size" min="96" max="152" step="1" value="128" aria-label="Headline size"><span class="glyph a2" aria-hidden="true"></span></label>
+          <button id="unravel" type="button" aria-label="Unravel" data-live><span class="glyph" aria-hidden="true"></span></button>
+        </div>
+        <div class="band bot" aria-hidden="true"><i class="p0"></i><i class="p1"></i></div>
+      </div>
+    </div>
+  </div>
+</canvas>
+<!--<span id="what" class="corner" target="_blank" rel="noopener" hidden>-->
+<span id="what" target="_blank" rel="noopener" hidden><!--<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4"/></svg>--></span>
+<p id="hint" class="corner">헤드라인변경, 색상변경, 글자 사이즈 변경 가능, UNRAVEL 클릭하면 실이 풀립니다^^</p>
+
+<script src="js/unsupported.js"></script>
+<script src="js/shaders.js"></script>
+<script src="js/knit.js"></script>
+</body>
+</html>
